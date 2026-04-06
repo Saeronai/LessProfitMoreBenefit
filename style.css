@@ -1,0 +1,377 @@
+:root {
+  --bg: #f6efe5;
+  --bg-strong: #e8dbc7;
+  --surface: rgba(255, 251, 245, 0.8);
+  --surface-border: rgba(82, 55, 27, 0.14);
+  --text: #2d1f14;
+  --muted: #6f5845;
+  --accent: #c96d2d;
+  --accent-dark: #8f4519;
+  --shadow: 0 20px 45px rgba(86, 56, 27, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(circle at top left, rgba(201, 109, 45, 0.18), transparent 28%),
+    linear-gradient(180deg, var(--bg), var(--bg-strong));
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  padding: 18px 20px;
+  backdrop-filter: blur(12px);
+  background: rgba(246, 239, 229, 0.78);
+  border-bottom: 1px solid rgba(82, 55, 27, 0.08);
+}
+
+.nav a {
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+}
+
+.nav a:hover {
+  color: var(--accent-dark);
+}
+
+.hero {
+  min-height: 72vh;
+  display: grid;
+  place-items: center;
+  padding: 80px 20px 60px;
+}
+
+.hero-content {
+  max-width: 760px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.8rem;
+  color: var(--accent-dark);
+}
+
+.hero h1 {
+  margin: 0;
+  max-width: 100%;
+  font-size: clamp(2.4rem, 7vw, 5rem);
+  line-height: 0.95;
+  overflow-wrap: anywhere;
+}
+
+.hero-text {
+  max-width: 580px;
+  margin: 22px auto 34px;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.cta,
+button {
+  display: inline-block;
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 24px;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  color: #fffaf4;
+  background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+  box-shadow: 0 12px 30px rgba(143, 69, 25, 0.25);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta:hover,
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(143, 69, 25, 0.3);
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px 80px;
+}
+
+.card {
+  margin-bottom: 24px;
+  padding: 30px;
+  border: 1px solid var(--surface-border);
+  border-radius: 24px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.9rem;
+}
+
+.card p,
+.idea-list {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.section-button {
+  margin-top: 18px;
+}
+
+.platform {
+  display: grid;
+  gap: 24px;
+}
+
+.intro-card {
+  text-align: center;
+}
+
+.idea-form {
+  display: grid;
+  gap: 18px;
+}
+
+.idea-form label {
+  display: grid;
+  gap: 8px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.idea-form input,
+.idea-form textarea {
+  width: 100%;
+  border: 1px solid rgba(82, 55, 27, 0.16);
+  border-radius: 16px;
+  padding: 14px 16px;
+  font: inherit;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.idea-form textarea {
+  resize: vertical;
+}
+
+.idea-form input:focus,
+.idea-form textarea:focus {
+  outline: 2px solid rgba(201, 109, 45, 0.28);
+  border-color: var(--accent);
+}
+
+.section-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.section-subtitle {
+  margin: 8px 0 0;
+}
+
+.count-badge,
+.rank {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 7px 12px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  background: rgba(201, 109, 45, 0.12);
+  color: var(--accent-dark);
+}
+
+.status-note {
+  display: inline-block;
+  margin: 18px auto 0;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(45, 31, 20, 0.06);
+  color: var(--accent-dark);
+  font-size: 0.95rem;
+}
+
+.idea-board {
+  display: grid;
+  gap: 16px;
+}
+
+.idea-item {
+  padding: 22px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(82, 55, 27, 0.1);
+}
+
+.idea-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 14px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.idea-text {
+  margin: 0 0 18px;
+}
+
+.vote-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.vote-button {
+  padding: 10px 18px;
+}
+
+.empty-state {
+  margin: 0;
+  padding: 18px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.feedback {
+  min-height: 1.6em;
+  margin-top: 18px;
+  font-weight: 700;
+  color: var(--accent-dark);
+}
+
+.hidden {
+  display: none;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(45, 31, 20, 0.45);
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-box {
+  position: relative;
+  width: min(620px, 100%);
+  padding: 32px;
+  border-radius: 24px;
+  background: #fffaf4;
+  box-shadow: 0 24px 50px rgba(45, 31, 20, 0.2);
+}
+
+.modal-box h2 {
+  margin-top: 0;
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 8px 14px;
+}
+
+.idea-list {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.toolbar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.toolbar label {
+  display: grid;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.toolbar select {
+  width: 100%;
+  border: 1px solid rgba(82, 55, 27, 0.16);
+  border-radius: 16px;
+  padding: 14px 16px;
+  font: inherit;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.back-link {
+  color: var(--accent-dark);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .nav {
+    gap: 16px;
+    padding: 16px 12px;
+    font-size: 0.95rem;
+  }
+
+  .hero {
+    min-height: 60vh;
+    padding-top: 56px;
+  }
+
+  .card {
+    padding: 22px;
+    border-radius: 18px;
+  }
+
+  .section-head,
+  .vote-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

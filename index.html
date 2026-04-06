@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LessProfitMoreBenefit</title>
+  <meta
+    name="description"
+    content="Eine erste Website ueber nachhaltige Ideen, Qualitaet und echten gesellschaftlichen Nutzen."
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <nav class="nav">
+    <a href="#top">Home</a>
+    <a href="#about">Ueber</a>
+    <a href="#vision">Vision</a>
+    <a href="#ideen">Ideen</a>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Erste Test-Website</p>
+      <h1>LessProfit<wbr>MoreBenefit</h1>
+      <p class="hero-text">Weniger Profit. Mehr Nutzen. Mehr Substanz.</p>
+      <a class="cta" href="#about">Projekt entdecken</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="card">
+      <h2>Ueber das Projekt</h2>
+      <p>
+        Diese Seite ist ein erster Ansatz fuer eine Plattform, die sich mit
+        sinnvollen Ideen, Qualität und nachhaltigem Denken beschaeftigt.
+      </p>
+      <p>
+        Ich möchte testen, wie man mit einer einfachen Website Gedanken,
+        Projekte und Inspiration sichtbar machen kann.
+      </p>
+      <button id="infoButton" type="button">Klick mich</button>
+    </section>
+
+    <section class="card">
+      <h2>Start</h2>
+      <p>
+        Wie koennen wir die Welt nachhaltiger gestalten?
+      </p>
+    </section>
+
+    <section id="vision" class="card">
+      <h2>Vision</h2>
+      <p>
+        Gute Ideen sollten nicht nur gut aussehen, sondern im Alltag wirklich
+        helfen. Deshalb steht hier der Nutzen fuer Menschen und Umwelt im
+        Mittelpunkt.
+      </p>
+    </section>
+
+    <section id="ideen" class="card">
+      <h2>Erste Ideen</h2>
+      <p>
+        Entdecke eine eigene Ideen-Oberflaeche, in der Vorschlaege nach Standort
+        und Bewertung sortiert werden koennen.
+      </p>
+      <ul class="idea-list">
+        <li>Nachhaltige Produkte besser erklaeren</li>
+        <li>Qualitaet ueber schnellen Konsum stellen</li>
+        <li>Praktische Loesungen fuer den Alltag sammeln</li>
+      </ul>
+      <a class="cta section-button" href="ideen.html">Zur Ideen-Oberflaeche</a>
+    </section>
+
+  </main>
+
+  <div id="projektModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-box">
+      <button id="closeModal" class="modal-close" type="button" aria-label="Fenster schliessen">X</button>
+      <h2>Ziel des Projekts</h2>
+      <p>
+        LessProfitMoreBenefit soll Menschen miteinander verbinden, die nachhaltiger
+        leben wollen und ihre Ideen mit anderen teilen moechten.
+      </p>
+      <p>
+        Jede Person kann einen Standort und eine Idee eintragen. Andere koennen
+        diese Ideen bewerten, sodass die hilfreichsten und beliebtesten
+        Vorschlaege oben erscheinen.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    const button = document.getElementById("infoButton");
+    const modal = document.getElementById("projektModal");
+    const closeModal = document.getElementById("closeModal");
+
+    button.addEventListener("click", function () {
+      modal.classList.remove("hidden");
+      modal.setAttribute("aria-hidden", "false");
+    });
+
+    closeModal.addEventListener("click", function () {
+      modal.classList.add("hidden");
+      modal.setAttribute("aria-hidden", "true");
+    });
+
+    modal.addEventListener("click", function (event) {
+      if (event.target === modal) {
+        modal.classList.add("hidden");
+        modal.setAttribute("aria-hidden", "true");
+      }
+    });
+  </script>
+</body>
+</html>

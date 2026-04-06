@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ideen | LessProfitMoreBenefit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="card">
+      <div class="page-header">
+        <div>
+          <p class="eyebrow">Community-Ideen</p>
+          <h1>Ideen nach Ort und Bewertung entdecken</h1>
+          <p class="hero-text">
+            Hier siehst du Vorschlaege aus verschiedenen Staedten und kannst sie
+            nach Standort oder Stimmen sortieren.
+          </p>
+        </div>
+        <a class="back-link" href="index.html#ideen">Zurueck zur Startseite</a>
+      </div>
+
+      <div class="toolbar">
+        <label for="locationFilter">
+          Standort waehlen
+          <select id="locationFilter">
+            <option value="alle">Alle Standorte</option>
+          </select>
+        </label>
+
+        <label for="sortFilter">
+          Sortierung
+          <select id="sortFilter">
+            <option value="votes-desc">Hohe Bewertung zuerst</option>
+            <option value="votes-asc">Niedrige Bewertung zuerst</option>
+            <option value="location-asc">Standort A-Z</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="ideasOverview" class="idea-board" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="ideen.js"></script>
+</body>
+</html>
